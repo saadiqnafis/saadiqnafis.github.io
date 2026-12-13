@@ -10,7 +10,7 @@ const PROJECTS = [
   {
     id: "spot-rl",
     featured: true,
-    title: "Teaching Boston Dynamics' SPOT with Reinforcement Learning",
+    title: "Training Boston Dynamics' SPOT with Reinforcement Learning",
     context: "Senior Honors Thesis · Colby INSITE Lab",
     period: "Jun 2025 – May 2026",
     category: "ai",
@@ -56,7 +56,7 @@ const PROJECTS = [
       "Independent power and timeline feasibility study",
     ],
     tags: ["Systems Engineering", "Power Analysis", "Space"],
-    images: ["images/projects/nasa-rascal-1.jpg"],
+    images: ["images/NASA-RASC-AL.png"],
     links: [],
   },
   {
