@@ -1,0 +1,6 @@
+.claude/
+.cursor/
+.DS_Store
+
+# Full-resolution original; the site uses the resized images/profile.jpg
+images/profile.jpeg
